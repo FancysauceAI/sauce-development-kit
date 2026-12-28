@@ -1,4 +1,4 @@
-/* eslint-disable @typescript-eslint/require-await -- the callbacks below are
+/* oxlint-disable typescript/require-await -- the callbacks below are
    deliberately async with nothing to await: what is under test is that
    attribute() handles a promise-returning callback at all. */
 import { beforeEach, describe, expect, it } from "vitest";

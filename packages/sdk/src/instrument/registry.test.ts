@@ -157,7 +157,7 @@ describe("InstrumentRegistry", () => {
         await Promise.resolve();
         // Stands in for a prototype patch, which takes the method value and
         // re-applies it with the caller's `this`, exactly as here.
-        // eslint-disable-next-line @typescript-eslint/unbound-method
+        // oxlint-disable-next-line typescript/unbound-method
         const original = Completions.prototype.create;
         Completions.prototype.create = function (body: unknown, options?: unknown) {
           patched.push("span");
@@ -224,12 +224,12 @@ describe("InstrumentRegistry", () => {
     const reg = registry();
     const client = new OpenAIish();
     reg.instrument(client, { attribution: { customer: "a", feature: "chat" } });
-    // eslint-disable-next-line @typescript-eslint/unbound-method -- compared, never called
+    // oxlint-disable-next-line typescript/unbound-method -- compared, never called
     const wrapper = client.chat.completions.create;
     reg.instrument(client, { attribution: { customer: "b" } });
     // The same wrapper, carrying the new options: a second wrapper would stack
     // a scope per instrument() call and leak the options of every earlier one.
-    // eslint-disable-next-line @typescript-eslint/unbound-method -- compared, never called
+    // oxlint-disable-next-line typescript/unbound-method -- compared, never called
     expect(client.chat.completions.create).toBe(wrapper);
     await client.chat.completions.create({ model: "m" });
     expect(calls[0].scope.attribution).toEqual({ customer: "b" });

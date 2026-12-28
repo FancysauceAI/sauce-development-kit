@@ -1,4 +1,4 @@
-/* eslint-disable @typescript-eslint/require-await -- the callbacks below are
+/* oxlint-disable typescript/require-await -- the callbacks below are
    deliberately async with nothing to await: what is under test is that a span
    started inside an async scope still sees it. */
 import {

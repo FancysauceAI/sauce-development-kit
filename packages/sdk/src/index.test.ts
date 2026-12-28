@@ -42,7 +42,7 @@ const spanningPatch =
     // What a real patch does with the scope its instrumentation stamps: the
     // filter ahead of the export queue lets a span through on nothing else.
     opts.allowScope(PATCH_SCOPE);
-    // eslint-disable-next-line @typescript-eslint/unbound-method -- re-applied with the caller's `this`
+    // oxlint-disable-next-line typescript/unbound-method -- re-applied with the caller's `this`
     const original = Completions.prototype.create;
     Completions.prototype.create = function (body: unknown) {
       const span = opts.tracerProvider.getTracer(PATCH_SCOPE).startSpan("chat");
