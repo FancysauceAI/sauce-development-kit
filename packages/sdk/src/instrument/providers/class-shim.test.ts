@@ -1,4 +1,4 @@
-/* eslint-disable @typescript-eslint/unbound-method -- the point of this suite
+/* oxlint-disable typescript/unbound-method -- the point of this suite
    is to inspect the method *values* on the SDK prototypes, never to call them. */
 import { trace } from "@opentelemetry/api";
 import { isWrapped } from "@opentelemetry/instrumentation";
