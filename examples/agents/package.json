@@ -1,0 +1,19 @@
+{
+  "name": "examples-agents",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types run.ts",
+    "test": "node --experimental-strip-types --test factory.test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@fancysauce/sdk": "workspace:*",
+    "examples-claude-agent": "workspace:*",
+    "examples-codex-agent": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.3",
+    "typescript": "^5.9.3"
+  }
+}

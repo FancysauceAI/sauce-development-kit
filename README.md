@@ -22,6 +22,8 @@ The SDK creates no spans on its own; the `@traceloop/instrumentation-*` package 
 
 Both instrumentation packages are optional peer dependencies, so installing only the one you need is expected. They are imported on demand, the first time you instrument a client of that provider.
 
+For agent workers, the [factory example](examples/agents/README.md) uses the same `fancy.init()` call and binds Claude and Codex launches to a scheduler job with `fancy.factory(deployment)`.
+
 ## Quickstart
 
 ```ts

@@ -1,5 +1,8 @@
+import { bindFactory, type FactoryDeployment } from "./factory.js";
 import { sdk } from "./process-sdk.js";
 
+export type { FactoryDeployment, FactoryJob, FactoryReport } from "./factory.js";
+export type { Batch as FactoryBatch } from "./factory-types.js";
 export type { InitOptions } from "./config.js";
 export type { AttributeOptions, ContextMode } from "./attribution/context.js";
 export type { BagInput } from "./attribution/normalize.js";
@@ -20,6 +23,7 @@ export { SCHEMA_VERSION } from "./contract.js";
  */
 export const fancy = {
   init: sdk.init,
+  factory: <C, X>(deployment: FactoryDeployment<C, X>) => bindFactory(sdk.config, deployment),
   attribute: sdk.attribute,
   instrument: sdk.instrument,
   recordBatchResult: sdk.recordBatchResult,
