@@ -7,5 +7,5 @@
       "@fancysauce/sdk": ["../../packages/sdk/src/index.ts"]
     }
   },
-  "include": ["*.ts"]
+  "include": ["*.ts", "../../packages/sdk/src/globals.d.ts"]
 }
