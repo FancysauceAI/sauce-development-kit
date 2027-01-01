@@ -1,0 +1,7 @@
+[hooks.state."fancysauce-savings@factory-fixture:hooks.json:session_start:0:0"]
+trusted_hash = "sha256:da903044fda76cb9b56ea9dd1072aa38838105bd8e10bfaa4e294765aef7f6e8"
+trusted_content_hash = "sha256:eadc18175a604e63a30221a252af7204f9ff8d8c92693956884ab29775bd5cb8"
+
+[hooks.state."fancysauce-savings@factory-fixture:hooks.json:user_prompt_submit:0:0"]
+trusted_hash = "sha256:162aba62ae31fe9bf07f174429cd53f8ecde917db4cfb0a61d52adf021289e21"
+trusted_content_hash = "sha256:eadc18175a604e63a30221a252af7204f9ff8d8c92693956884ab29775bd5cb8"

@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "paths": {
+      "@fancysauce/sdk": ["../../packages/sdk/src/index.ts"]
+    }
+  },
+  "include": ["*.ts"]
+}
